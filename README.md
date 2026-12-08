@@ -19,9 +19,12 @@ Repository (https://archive.ics.uci.edu/dataset/222/bank+marketing) and put `ban
 ## Run
 
 ```bash
-pip install pandas scikit-learn matplotlib
-python LMprojectinVS.py
+python -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
 ```
+
+Open `evaluation_report.ipynb` in VS Code, select the `.venv` kernel, and run all cells.
 
 ## So far
 
